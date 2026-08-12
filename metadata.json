@@ -1,0 +1,8 @@
+{
+  "name": "Chronos Booth",
+  "description": "Step into history with this time-travel photo booth. Capture your portrait and instantly transport yourself into iconic historical eras.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
